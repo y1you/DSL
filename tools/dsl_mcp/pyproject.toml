@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "designer-dsl-mcp"
+version = "0.1.0"
+description = "MCP server and client for the Substance Designer DSL plugin"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2,<2"]
+
+[project.scripts]
+designer-dsl-mcp = "designer_dsl_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["designer_dsl_mcp*"]

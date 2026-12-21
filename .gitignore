@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+!.env.example
+
+# Rust
+/native/target/
+*.pdb
+/designer_plugin/DSL/DSL/native/*.pyd
+/designer_plugin/DSL/DSL/native/native_manifest.json
+
+# Distribution artifacts
+/dist/
+*.sdplugin
+*.egg-info/
+dsl_graph_layout_debug.json
+
+/temp
+# 保留本地探针为忽略项，但让正式回归测试能被 Git 发现。
+/tests/*
+!/tests/test_*.py

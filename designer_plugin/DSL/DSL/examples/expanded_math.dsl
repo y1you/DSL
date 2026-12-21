@@ -1,0 +1,10 @@
+float3 axis_x = float3(1.0, 0.0, 0.0);
+float3 axis_y = float3(0.0, 1.0, 0.0);
+float3 perpendicular = cross(axis_x, axis_y);
+float3 normal = normalize(float3(3.0, 4.0, 0.0));
+float separation = distance(axis_x, axis_y);
+float mask = smoothstep(0.0, 2.0, separation);
+float angle = radians(180.0);
+float factor = rcp(angle);
+float3 result = mad(perpendicular, float3(mask), normal * factor);
+return float4(result, 1.0);
